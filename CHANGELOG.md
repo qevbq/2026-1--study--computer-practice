@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [6.0.0](https://github.com/qevbq/2026-1--study--computer-practice/compare/v5.0.0...v6.0.0) (2026-11-21)
+
+
+### Features
+
+* **lab06:** done ([b40f973](https://github.com/qevbq/2026-1--study--computer-practice/commit/b40f973eef35a70708ff8e4b68c22f8eda8957de))
+
 ## [5.0.0](https://github.com/qevbq/2026-1--study--computer-practice/compare/v4.0.0...v5.0.0) (2026-11-07)
 
 
