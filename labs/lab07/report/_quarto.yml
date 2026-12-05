@@ -2,6 +2,8 @@ project:
   title: "report"
   output-dir: "_output"
 
+jupyter: lab07-1.12
+
 standalone: true
 self-contained: true
 

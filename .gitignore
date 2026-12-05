@@ -362,5 +362,10 @@ plugins
 .vagrant/
 .vagrant.d/
 .vbox/
+
+# локальные заметки, в релиз не входят
+/local/
+# файл задания, в репозиторий не кладётся
+/007-lab_data-science.pdf
 .config/
 vm/
