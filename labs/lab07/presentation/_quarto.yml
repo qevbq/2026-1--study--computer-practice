@@ -13,6 +13,8 @@ crossref:
   lol-title: Листинги
 format: # Formats
   beamer: # Pdf output format
+    slide-level: 2
+    block-headings: false
     toc: true
     toc-title: Содержание
     number-sections: false
